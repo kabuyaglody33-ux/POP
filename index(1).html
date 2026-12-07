@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071329">
+  <title>POP — Plateforme d’Opportunités et de Partage</title>
+  <style>
+    :root{--navy:#071329;--navy2:#10264b;--blue:#2457d6;--gold:#f4c542;--ink:#17213b;--muted:#667085;--bg:#f4f6fb;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    header{background:var(--navy);color:#fff;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    .brand{font-size:32px;font-weight:900;letter-spacing:2px;color:#020817;text-shadow:0 1px 0 #61708c}
+    .brand span{color:#020817}
+    nav{display:flex;gap:18px;flex-wrap:wrap}
+    nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:700}
+    nav a:hover{color:var(--gold)}
+    .hero{background:linear-gradient(135deg,#071329,#173c70);color:#fff;text-align:center;padding:78px 20px}
+    .hero h1{font-size:clamp(34px,6vw,54px);line-height:1.15;margin-bottom:12px}
+    .hero h1 span{color:var(--gold)}
+    .hero p{margin:8px auto;max-width:720px}
+    .slogan{color:var(--gold);font-weight:800;font-size:20px;margin-top:12px!important}
+    .btn{display:inline-block;background:var(--gold);color:var(--navy);padding:13px 23px;border-radius:8px;text-decoration:none;font-weight:800;margin-top:22px;border:0;cursor:pointer}
+    section{padding:52px 6%}
+    .section-title{text-align:center;color:var(--navy);font-size:28px;margin-bottom:28px}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+    .card{background:#fff;border-radius:13px;padding:23px;box-shadow:0 5px 20px #0b1b3b0d}
+    .card h3{color:#173c70;margin:8px 0}
+    .card p{color:var(--muted)}
+    .tag{display:inline-block;background:#fff2c7;color:#765600;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:700}
+    .form-box{max-width:620px;margin:auto;background:#fff;padding:26px;border-radius:14px;box-shadow:0 5px 22px #0b1b3b10}
+    label{font-weight:700;font-size:14px}
+    input,textarea,select{width:100%;padding:13px;margin:8px 0 17px;border:1px solid #d9deea;border-radius:7px;font:inherit}
+    .form-box button{width:100%;padding:14px;background:var(--navy2);color:#fff;border:0;border-radius:8px;font-weight:800;cursor:pointer}
+    #message{margin-top:14px;color:#176b3a;font-weight:700}
+    .contact{background:var(--navy);color:#fff;text-align:center}
+    .contact h2{color:var(--gold);margin-bottom:12px}
+    .contact a:not(.btn){color:var(--gold)}
+    footer{text-align:center;background:#030a18;color:#c5cede;padding:20px;font-size:13px}
+    @media(max-width:600px){header{justify-content:center;text-align:center}nav{justify-content:center;gap:12px}.hero{padding:58px 18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand" aria-label="POP">POP</div>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#opportunites">Opportunités</a>
+      <a href="#publier">Publier</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <h1>Bienvenue sur <span>POP</span></h1>
+      <p><strong>Plateforme d’Opportunités et de Partage</strong></p>
+      <p class="slogan">Pambola o pambola ma !</p>
+      <p>Découvrez des opportunités, partagez vos projets et construisez ensemble un avenir meilleur.</p>
+      <a class="btn" href="#opportunites">Découvrir les opportunités</a>
+    </section>
+
+    <section id="opportunites">
+      <h2 class="section-title">Nos opportunités</h2>
+      <div class="cards">
+        <article class="card"><span class="tag">Entrepreneuriat</span><h3>Opportunités d’affaires</h3><p>Découvrez des idées de business, des projets et des possibilités de collaboration.</p></article>
+        <article class="card"><span class="tag">Emploi</span><h3>Emplois et formations</h3><p>Explorez des annonces d’emploi, des stages et des possibilités de formation.</p></article>
+        <article class="card"><span class="tag">Investissement</span><h3>Projets et partenariats</h3><p>Présentez vos projets et trouvez des personnes intéressées par vos initiatives.</p></article>
+        <article class="card"><span class="tag">Communauté</span><h3>Partage et entraide</h3><p>Partagez vos connaissances, vos expériences et vos opportunités avec les autres.</p></article>
+      </div>
+    </section>
+
+    <section id="publier">
+      <h2 class="section-title">Publier une opportunité</h2>
+      <div class="form-box">
+        <form id="publishForm">
+          <label for="name">Votre nom</label>
+          <input id="name" type="text" placeholder="Entrez votre nom" required>
+          <label for="title">Titre de l’opportunité</label>
+          <input id="title" type="text" placeholder="Ex. : Offre d’emploi" required>
+          <label for="category">Catégorie</label>
+          <select id="category">
+            <option>Entrepreneuriat</option><option>Emploi</option><option>Formation</option>
+            <option>Investissement</option><option>Partage et entraide</option><option>Autre</option>
+          </select>
+          <label for="description">Description</label>
+          <textarea id="description" rows="4" placeholder="Décrivez votre opportunité..." required></textarea>
+          <button type="submit">Envoyer mon opportunité sur WhatsApp</button>
+          <p id="message" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contactez POP</h2>
+      <p>Une question ou une proposition ? Contactez-nous.</p>
+      <p>WhatsApp : <a href="https://wa.me/243812661002">+243 81 266 1 002</a></p>
+      <p>Email : <a href="mailto:kabuyaglody33@gmail.com">kabuyaglody33@gmail.com</a></p>
+      <a class="btn" href="https://wa.me/243812661002">Écrire sur WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 POP — Plateforme d’Opportunités et de Partage.</p>
+    <p>Pambola o pambola ma !</p>
+  </footer>
+
+  <script>
+    document.getElementById("publishForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const title = document.getElementById("title").value.trim();
+      const category = document.getElementById("category").value;
+      const description = document.getElementById("description").value.trim();
+      const message = `Nouvelle opportunité POP\nNom : ${name}\nTitre : ${title}\nCatégorie : ${category}\nDescription : ${description}`;
+      document.getElementById("message").textContent = "Ouverture de WhatsApp pour envoyer votre proposition…";
+      window.open("https://wa.me/243812661002?text=" + encodeURIComponent(message), "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
