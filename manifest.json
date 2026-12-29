@@ -1,0 +1,13 @@
+{
+  "background_color": "#0c3e94",
+  "description": "Organisez votre déménagement à Kinshasa avec Mul Déménagements.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Mul Déménagements",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Mul",
+  "start_url": "/",
+  "theme_color": "#c0193f",
+  "id": "/"
+}
